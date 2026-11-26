@@ -1,16 +1,17 @@
-## Hi there 👋
+I am Kazi Zainab
 
-<!--
-**zkaz1i/zkaz1i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year B.E. student specializing in Artificial Intelligence and Machine Learning under Visvesvaraya Technological University (VTU). I'm interested in applied machine learning, backend development, and full-stack software development, with a focus on building practical projects and strengthening my technical foundation.
 
-Here are some ideas to get you started:
+Technical skills:
+Programming Languages: C, Python, Java
+Machine Learning & Data Science: NumPy, Pandas, scikit-learn, Matplotlib
+Web Development: HTML, CSS, JavaScript, Flask, Spring Boot
+Backend & Database: Spring Security, REST APIs, JWT Authentication, Role-Based Access Control (RBAC), PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've worked on projects through internships, hackathons, and academic collaborations, gaining practical experience in software development, machine learning, backend engineering, and database management. Beyond coding, I have a strong interest in public speaking, presentations, and leadership. I enjoy collaborating with teams, communicating ideas, and taking responsibility for getting things done. I am an avid learner, aspiring CS engineer, and an excellent student.
+
+Currently, I am looking for hands on experience to work on and learn through parallelly as I complete my academics. I am open to work in Internships, Hackathons and jobs with flexible hours.
+
+My LinkedIn profile: https://www.linkedin.com/in/kazi-zainab/
+
+Feel free to explore my repositories. My best work can be seen in CollegeCart for backend work on User Authentication and Management backend, Bike_Sharing_Prediction and Human_Action_Detection for my work on Machine Learning, and Weather_Forecast for my first Full Stack Develeopment.
