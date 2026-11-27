@@ -2,7 +2,7 @@ I am Kazi Zainab.
 
 I'm a second-year B.E. student specializing in Artificial Intelligence and Machine Learning under Visvesvaraya Technological University (VTU). I'm interested in applied machine learning, backend development, and full-stack software development, with a focus on building practical projects and strengthening my technical foundation.
 
-Technical skills:
+### Technical skills:
 - Programming Languages: C, Python, Java
 - Machine Learning & Data Science: NumPy, Pandas, scikit-learn, Matplotlib
 - Web Development: HTML, CSS, JavaScript, Flask, Spring Boot
@@ -15,4 +15,4 @@ Currently, I am looking for hands on experience to work on and learn through par
 My LinkedIn profile: https://www.linkedin.com/in/kazi-zainab/
 My email: kazizainab200@gmail.com
 
-Feel free to explore my repositories. My best work can be seen in CollegeCart for backend work on User Authentication and Management backend, Bike_Sharing_Prediction and Human_Action_Detection for my work on Machine Learning, and Weather_Forecast for my first Full Stack Development.
+Feel free to explore my repositories. My best work can be seen in *CollegeCart* for backend work on *User Authentication and Management backend*, *Bike_Sharing_Prediction and Human_Action_Detection* for my work on *Machine Learning*, and *Weather_Forecast* for my first *Full Stack Development*.
