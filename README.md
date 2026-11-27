@@ -2,7 +2,7 @@ I am Kazi Zainab.
 
 I'm a second-year B.E. student specializing in Artificial Intelligence and Machine Learning under Visvesvaraya Technological University (VTU). I'm interested in applied machine learning, backend development, and full-stack software development, with a focus on building practical projects and strengthening my technical foundation.
 
-# Technical skills:
+## Technical skills:
 - Programming Languages: C, Python, Java
 - Machine Learning & Data Science: NumPy, Pandas, scikit-learn, Matplotlib
 - Web Development: HTML, CSS, JavaScript, Flask, Spring Boot
